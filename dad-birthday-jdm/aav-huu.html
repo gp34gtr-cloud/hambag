@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="mn">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Аав хүү — шөнө, 2 суудал, 2 R34 drift, үнсэлтийн пиксел зураг."
+    />
+    <meta name="theme-color" content="#070708" />
+    <title>Аав хүү 2 дээр</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/site.css" />
+  </head>
+  <body data-page="bond" class="page-bg-r34 page-lang-mn">
+    <a class="skip" href="#main">Агуулга руу очих</a>
+    <nav class="site-nav" aria-label="Үндсэн цэс">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">Birthday Run</span>
+        <span class="brand-sub">Дурсамжийн төсөл</span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html" data-nav="home">Нүүр</a>
+        <a href="message.html" data-nav="message">Мессеж</a>
+        <a href="aav-huu.html" data-nav="bond">Аав хүү</a>
+      </div>
+    </nav>
+
+    <header class="hero-bg hero-inner" role="presentation"></header>
+
+    <main class="page page-wide bond-page" id="main">
+      <h1 class="page-title">Аав хүү 2 дээр</h1>
+      <p class="page-sub">
+        Хоёр суудал дээр ойр сууж байгаа — аав төрсөн өдрийн малгайтай, хүү үнсэж байна; хажууд хоёр R34 drift.
+      </p>
+      <p class="bond-caption">
+        Доорх товчоор зогсоож, нэг кадр дээр үлээгээрэй.
+      </p>
+      <div class="bond-canvas-shell">
+        <canvas
+          id="bondCanvas"
+          width="256"
+          height="144"
+          role="img"
+          aria-label="Шөнийн сцэн: хоёр суудал, аав хүү, хажуу талд хоёр Nissan R34 drift, үнсэлт"
+        ></canvas>
+      </div>
+      <p style="text-align: center; margin-top: 0.5rem">
+        <button type="button" class="btn btn-ghost" id="bondPause" style="font-size: 0.85rem">
+          Зогсоох
+        </button>
+      </p>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer-inner">
+        <p>Арын зураг: нүүртэй ижил <code style="color: var(--gold)">assets/bg-r34.jpg</code>.</p>
+      </div>
+    </footer>
+
+    <script src="js/site.js" defer></script>
+    <script src="js/aav-huu.js" defer></script>
+  </body>
+</html>

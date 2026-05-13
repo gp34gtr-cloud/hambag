@@ -1,0 +1,12 @@
+GitHub Pages checklist
+-----------------------
+1) Put EVERY site file at the repo ROOT (next to index.html), OR put the whole site inside the /docs folder and set Pages to "main" + "/docs".
+
+2) GitHub: Settings -> Pages -> Build and deployment -> Source: "Deploy from a branch" -> Branch: main -> folder "/ (root)" or "/docs" -> Save.
+
+3) Your site URL is: https://YOUR_USERNAME.github.io/REPOSITORY_NAME/
+   Open that URL (wait 1-3 minutes after the first deploy).
+
+4) Commit the whole folder: index.html, message.html, aav-huu.html, css/, js/, assets/ (.nojekyll too).
+
+5) If the repo only contains a subfolder (example: experiment/dad-birthday-jdm/) GitHub will NOT auto-serve that path unless you use that full path in the URL or move files to root/docs.

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="mn">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Төрсөн өдрийн мессеж — пиксел нээлт болон баярын үг." />
+    <meta name="theme-color" content="#070708" />
+    <title>Мессеж — Төрсөн өдөр</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700;800&family=Press+Start+2P&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/site.css" />
+  </head>
+  <body data-page="message" class="page-bg-r32 page-lang-mn message-pending">
+    <a class="skip" href="#letter">Агуулга руу очих</a>
+    <nav class="site-nav" aria-label="Үндсэн цэс">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">Birthday Run</span>
+        <span class="brand-sub">Дурсамжийн төсөл</span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html" data-nav="home">Нүүр</a>
+        <a href="message.html" data-nav="message">Мессеж</a>
+        <a href="aav-huu.html" data-nav="bond">Аав хүү</a>
+      </div>
+    </nav>
+
+    <div class="message-stage-wrap">
+      <div class="hero-bg message-stage-bg" aria-hidden="true"></div>
+      <div class="message-stage-dim" aria-hidden="true"></div>
+      <div class="message-stage-content">
+        <canvas
+          id="birthdayPixels"
+          width="200"
+          height="112"
+          role="img"
+          aria-label="Пиксел зураг: R32 машин, гарч ирсэн хүүхэд, үсрэлт, торгоос"
+        ></canvas>
+        <p id="pixelMongolText" class="pixel-mongol-title" hidden>Төрсөн өдрийн мэнд!</p>
+        <button type="button" class="btn btn-ghost pixel-skip" id="skipPixelIntro">
+          Алгасах
+        </button>
+      </div>
+    </div>
+
+    <main class="page" id="main" aria-hidden="true">
+      <h1 class="page-title" id="letter">Мессеж</h1>
+      <p class="page-sub">Төрсөн өдөрт <span data-honoree>Аав</span>даа.</p>
+
+      <article class="card prose">
+        <p>
+          Хүү нь үргэлж аавдаа хайртайшүү. Хичээл дээр байхдаа санаад байдаг, хурдан хариулж аавтайгаа
+          тоглоомоор баймаар байдаг.
+        </p>
+        <p class="pull">
+          Миний хайртай аавын төрсөн өдрийн мэнд, хайртай шүү. ХАМБАГА нь хайртай шүү.
+        </p>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer-inner">
+        <p>
+          Мессежийн арын зураг:
+          <code style="color: var(--gold)">assets/bg-r32.jpg</code> — өөрийн зөвшөөрөлтэй зураар солино
+          уу.
+        </p>
+      </div>
+    </footer>
+
+    <script src="js/site.js" defer></script>
+    <script src="js/message-pixel.js" defer></script>
+  </body>
+</html>
